@@ -1,0 +1,37 @@
+{
+  "title": "Kartini Princess of Java",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Kartini Princess of Java.mp4",
+  "segmentTime": 5,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Kartini Princess of Java.Indonesian.srt",
+      "cues": 472,
+      "default": true
+    },
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Kartini Princess of Java.Indonesian [Original] (forced).srt",
+      "cues": 30,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Kartini Princess of Java.English.srt",
+      "cues": 1090,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T05:49:11Z"
+}
